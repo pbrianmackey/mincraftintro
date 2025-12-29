@@ -1,0 +1,10 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="MCPlugin:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/MCPlugin_jar</output-path>
+    <root id="archive" name="MCPlugin.jar">
+      <element id="module-output" name="MCPlugin" />
+      <element id="extracted-dir" path="$USER_HOME$/Desktop/Paper/Spigot/Spigot/Spigot-API/target/spigot-api-1.21.10-R0.1-SNAPSHOT.jar" path-in-jar="/" />
+      <element id="file-copy" path="$PROJECT_DIR$/plugin.yml" />
+    </root>
+  </artifact>
+</component>
